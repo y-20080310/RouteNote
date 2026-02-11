@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RouteNote - 旅程を簡単・直感的に作成・保存・表示できるWebアプリケーション">
+    <title>RouteNote - 旅程管理アプリ</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body class="home-page">
+    <!-- ナビゲーション -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="navbar-container">
+                <a href="index.html" class="navbar-brand">
+                    RouteNote
+                </a>
+                <button class="navbar-toggle" aria-label="メニュー">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="navbar-nav">
+                    <li><a href="index.html" class="navbar-link">ホーム</a></li>
+                    <li><a href="create.html" class="navbar-link">作成する</a></li>
+                    <li><a href="list.html" class="navbar-link">保存一覧</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="hero" id="hero">
+        <div class="hero-background"></div>
+        <div class="hero-background-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">RouteNote</h1>
+            <p class="hero-subtitle">
+                旅程を簡単・直感的に作成・保存・表示<br>
+                あなたの旅をもっとスマートに
+            </p>
+            <div class="hero-cta">
+                <a href="create.html" class="btn btn-primary btn-lg">
+                    旅程を作成する
+                </a>
+                <a href="list.html" class="btn btn-secondary btn-lg">
+                    保存した旅程を見る
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 機能紹介セクション -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">RouteNoteでできること</h2>
+                <p class="section-description">
+                    旅行計画から日々の移動まで、あらゆる旅程を美しく管理
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card scroll-reveal">
+                    <h3 class="feature-title">簡単作成</h3>
+                    <p class="feature-description">
+                        直感的なフォームで旅程を簡単に作成。路線、時刻、座席情報まで詳細に記録できます。
+                    </p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <h3 class="feature-title">ローカル保存</h3>
+                    <p class="feature-description">
+                        作成した旅程はブラウザに保存。いつでもアクセスでき、プライバシーも安心です。
+                    </p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <h3 class="feature-title">マルチデバイス対応</h3>
+                    <p class="feature-description">
+                        スマホ、タブレット、PCどのデバイスでも快適に使える、レスポンシブデザイン。
+                    </p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <h3 class="feature-title">見やすい表示</h3>
+                    <p class="feature-description">
+                        時刻表風のレイアウトで、旅程を一目で把握。美しいデザインで旅の計画も楽しく。
+                    </p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <h3 class="feature-title">データ出力</h3>
+                    <p class="feature-description">
+                        JSON形式でデータをエクスポート可能。バックアップや他のツールとの連携も簡単。
+                    </p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <h3 class="feature-title">シンプルUI</h3>
+                    <p class="feature-description">
+                        清潔感のある水色ベースのデザイン。操作に迷わない、やさしいインターフェース。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aboutセクション -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text scroll-reveal">
+                    <h2>RouteNoteとは？</h2>
+                    <p>
+                        RouteNoteは、旅行や日々の移動計画を簡単に作成・管理できるWebアプリケーションです。
+                    </p>
+                    <p>
+                        複雑な旅程も、直感的な操作で美しく整理。時刻表のような見やすいレイアウトで、
+                        移動の詳細を一目で確認できます。
+                    </p>
+                    <p>
+                        すべてのデータはブラウザ内に保存されるため、インターネット接続なしでも
+                        いつでもアクセス可能。あなたの旅の記録を、安全にそして美しく保管します。
+                    </p>
+                </div>
+                <div class="about-image scroll-reveal">
+                    <div style="text-align: center; color: var(--primary-500);">
+                        <div style="font-size: 1.5rem; font-weight: 700;">あらゆる移動を記録</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTAセクション -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>今すぐ始めよう</h2>
+            <p>RouteNoteで、あなたの旅をもっとスマートに管理しませんか？</p>
+            <div class="cta-buttons">
+                <a href="create.html" class="btn btn-white btn-lg">
+                    旅程を作成する
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">RouteNote</div>
+                <ul class="footer-links">
+                    <li><a href="index.html" class="footer-link">ホーム</a></li>
+                    <li><a href="create.html" class="footer-link">作成する</a></li>
+                    <li><a href="list.html" class="footer-link">保存一覧</a></li>
+                </ul>
+            </div>
+            <div class="footer-copyright">
+                &copy; 2026 RouteNote. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/navbar.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>

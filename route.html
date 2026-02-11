@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RouteNote - 旅程表示">
+    <title>旅程表示 - RouteNote</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/route.css">
+</head>
+
+<body>
+    <!-- ナビゲーション -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-container">
+                <a href="index.html" class="navbar-brand">
+                    RouteNote
+                </a>
+                <button class="navbar-toggle" aria-label="メニュー">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="navbar-nav">
+                    <li><a href="index.html" class="navbar-link">ホーム</a></li>
+                    <li><a href="create.html" class="navbar-link">作成する</a></li>
+                    <li><a href="list.html" class="navbar-link">保存一覧</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- メインコンテンツ -->
+    <main class="route-page">
+        <div class="container">
+            <!-- 旅程ヘッダー -->
+            <div id="tripHeader" class="trip-header"></div>
+
+            <!-- ルート表示エリア -->
+            <div id="routesDisplay"></div>
+        </div>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/navbar.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/route.js"></script>
+</body>
+
+</html>

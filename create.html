@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RouteNote - 旅程作成ページ">
+    <title>旅程作成 - RouteNote</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/create.css">
+</head>
+
+<body>
+    <!-- ナビゲーション -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-container">
+                <a href="index.html" class="navbar-brand">
+                    RouteNote
+                </a>
+                <button class="navbar-toggle" aria-label="メニュー">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="navbar-nav">
+                    <li><a href="index.html" class="navbar-link">ホーム</a></li>
+                    <li><a href="create.html" class="navbar-link">作成する</a></li>
+                    <li><a href="list.html" class="navbar-link">保存一覧</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- メインコンテンツ -->
+    <main class="create-page">
+        <div class="create-container">
+            <!-- ページヘッダー -->
+            <div class="page-header">
+                <h1 class="page-title">旅程を作成</h1>
+                <p class="page-description">旅程の基本情報を入力して、ルートと区間を追加しましょう</p>
+            </div>
+
+            <!-- 旅程基本情報フォーム -->
+            <div class="trip-form-card">
+                <h2 class="form-section-title">
+                    <span>旅程基本情報</span>
+                </h2>
+
+                <form id="tripForm">
+                    <div class="form-group">
+                        <label for="tripName" class="form-label required">旅程名</label>
+                        <input type="text" id="tripName" class="form-input" placeholder="例：春の伊豆旅行" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="startDate" class="form-label required">開始日</label>
+                            <input type="date" id="startDate" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="endDate" class="form-label required">終了日</label>
+                            <input type="date" id="endDate" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="button" id="addRouteBtn" class="btn btn-primary btn-icon">
+                            <span>ルートを追加</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- ルート一覧 -->
+            <div id="routesContainer" class="routes-container"></div>
+
+            <!-- メニューバー -->
+            <div class="menu-bar">
+                <button type="button" id="saveBtn" class="btn btn-success btn-icon">
+                    <span>保存</span>
+                </button>
+                <button type="button" id="previewBtn" class="btn btn-primary btn-icon">
+                    <span>プレビュー</span>
+                </button>
+                <button type="button" id="exportJsonBtn" class="btn btn-secondary btn-icon">
+                    <span>JSON出力</span>
+                </button>
+                <button type="button" id="importBtn" class="btn btn-secondary btn-icon">
+                    <span>JSON読込</span>
+                </button>
+                <input type="file" id="importInput" style="display: none;" accept=".json">
+                <button type="button" id="clearBtn" class="btn btn-danger btn-icon">
+                    <span>クリア</span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/navbar.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/create.js"></script>
+</body>
+
+</html>

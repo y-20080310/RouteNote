@@ -1,0 +1,380 @@
+/* ========================================
+   Route.html 専用スタイル
+   ======================================== */
+
+/* ===== ページレイアウト ===== */
+.route-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--gray-50) 0%, var(--primary-50) 100%);
+    padding: var(--spacing-2xl) 0;
+}
+
+/* ===== 旅程ヘッダー ===== */
+.trip-header {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-2xl);
+    margin-bottom: var(--spacing-xl);
+    box-shadow: var(--shadow-lg);
+    animation: fadeIn 0.6s ease-out;
+}
+
+.trip-header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-lg);
+    gap: var(--spacing-md);
+}
+
+.trip-title-section h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary-600), var(--primary-400));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: var(--spacing-sm);
+}
+
+.trip-date-range {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: 1.125rem;
+    color: var(--gray-700);
+    margin-bottom: var(--spacing-md);
+}
+
+.trip-summary {
+    display: flex;
+    gap: var(--spacing-2xl);
+    padding: var(--spacing-lg);
+    background: linear-gradient(135deg, var(--primary-50), var(--pastel-blue));
+    border-radius: var(--radius-lg);
+}
+
+.trip-summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.trip-summary-label {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.trip-summary-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-700);
+}
+
+/* ===== アクションボタン ===== */
+.trip-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+/* ===== ルート表示 ===== */
+.route-display {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-2xl);
+    margin-bottom: var(--spacing-xl);
+    box-shadow: var(--shadow-lg);
+    animation: slideInRight 0.6s ease-out;
+}
+
+.route-display-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 3px solid var(--primary-500);
+}
+
+.route-display-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--gray-900);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.route-display-date {
+    font-size: 1rem;
+    color: var(--gray-600);
+    background: var(--primary-100);
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-full);
+    font-weight: 600;
+}
+
+/* ===== 時刻表風レイアウト ===== */
+.timetable {
+    position: relative;
+}
+
+.timetable-section {
+    position: relative;
+    padding-left: var(--spacing-2xl);
+    margin-bottom: var(--spacing-lg);
+}
+
+.timetable-section::before {
+    content: '';
+    position: absolute;
+    left: 12px;
+    top: 40px;
+    bottom: -20px;
+    width: 4px;
+    background: linear-gradient(180deg, var(--primary-500), var(--primary-300));
+    border-radius: var(--radius-full);
+}
+
+.timetable-section:last-child::before {
+    bottom: 40px;
+}
+
+.timetable-station {
+    position: relative;
+    margin-bottom: var(--spacing-sm);
+}
+
+.station-marker {
+    position: absolute;
+    left: -28px;
+    top: 8px;
+    width: 28px;
+    height: 28px;
+    background: var(--white);
+    border: 4px solid var(--primary-500);
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-md);
+    z-index: 2;
+}
+
+.station-marker.departure {
+    background: var(--primary-500);
+}
+
+.station-marker.arrival {
+    background: var(--success);
+    border-color: var(--success);
+}
+
+.station-info {
+    background: var(--gray-50);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    border-left: 4px solid var(--primary-500);
+    transition: all var(--transition-base);
+}
+
+.station-info:hover {
+    background: var(--primary-50);
+    transform: translateX(4px);
+    box-shadow: var(--shadow-md);
+}
+
+.station-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin-bottom: 0.25rem;
+}
+
+.station-time {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primary-600);
+    margin-bottom: 0.25rem;
+}
+
+.station-platform {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    display: inline-block;
+    background: var(--white);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-md);
+}
+
+/* ===== 区間情報 ===== */
+.section-details {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-md);
+    margin: var(--spacing-sm) 0;
+    border: 2px solid var(--primary-200);
+}
+
+.section-train-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.train-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.train-info-label {
+    font-size: 0.75rem;
+    color: var(--gray-600);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.train-info-value {
+    font-size: 1rem;
+    color: var(--gray-900);
+    font-weight: 600;
+}
+
+.train-info-value.highlight {
+    color: var(--primary-600);
+    font-size: 1.125rem;
+}
+
+.section-route-info {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm);
+    background: linear-gradient(90deg, var(--primary-50), var(--pastel-blue));
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-sm);
+}
+
+.route-arrow {
+    font-size: 1.5rem;
+    color: var(--primary-500);
+}
+
+.section-fare-info {
+    display: flex;
+    gap: var(--spacing-lg);
+    justify-content: flex-end;
+}
+
+.fare-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.25rem;
+}
+
+.fare-label {
+    font-size: 0.75rem;
+    color: var(--gray-600);
+    font-weight: 600;
+}
+
+.fare-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-700);
+}
+
+.fare-total {
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: var(--primary-500);
+    color: var(--white);
+    border-radius: var(--radius-md);
+}
+
+/* ===== 空状態 ===== */
+.no-sections {
+    text-align: center;
+    padding: var(--spacing-2xl);
+    color: var(--gray-500);
+}
+
+/* ===== 印刷スタイル ===== */
+@media print {
+
+    .navbar,
+    .trip-actions,
+    .btn {
+        display: none !important;
+    }
+
+    .route-page {
+        background: white;
+    }
+
+    .trip-header,
+    .route-display {
+        box-shadow: none;
+        page-break-inside: avoid;
+    }
+}
+
+/* ===== レスポンシブ ===== */
+@media (max-width: 768px) {
+    .trip-header-top {
+        flex-direction: column;
+    }
+
+    .trip-actions {
+        width: 100%;
+    }
+
+    .trip-actions .btn {
+        flex: 1;
+    }
+
+    .trip-summary {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .trip-title-section h1 {
+        font-size: 2rem;
+    }
+
+    .section-train-info {
+        grid-template-columns: 1fr;
+    }
+
+    .section-route-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section-fare-info {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .fare-item {
+        align-items: flex-start;
+    }
+}
+
+/* ===== バッジ ===== */
+.section-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: var(--radius-full);
+    background: var(--primary-500);
+    color: var(--white);
+    margin-right: var(--spacing-xs);
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RouteNote - 保存した旅程一覧">
+    <title>保存一覧 - RouteNote</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/list.css">
+</head>
+
+<body>
+    <!-- ナビゲーション -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-container">
+                <a href="index.html" class="navbar-brand">
+                    RouteNote
+                </a>
+                <button class="navbar-toggle" aria-label="メニュー">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="navbar-nav">
+                    <li><a href="index.html" class="navbar-link">ホーム</a></li>
+                    <li><a href="create.html" class="navbar-link">作成する</a></li>
+                    <li><a href="list.html" class="navbar-link">保存一覧</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- メインコンテンツ -->
+    <main class="list-page">
+        <div class="container">
+            <!-- ページヘッダー -->
+            <div class="page-header">
+                <h1 class="page-title">保存した旅程</h1>
+                <p class="page-description">保存された旅程を確認・編集・削除できます</p>
+            </div>
+
+            <!-- ツールバー -->
+            <div class="toolbar">
+                <div class="search-box">
+                    <input type="text" id="searchInput" class="form-input search-input" placeholder="旅程名で検索...">
+                </div>
+                <div class="toolbar-actions">
+                    <button type="button" id="selectAllBtn" class="btn btn-secondary btn-sm">
+                        すべて選択
+                    </button>
+                    <button type="button" id="deselectAllBtn" class="btn btn-secondary btn-sm">
+                        選択解除
+                    </button>
+                    <a href="create.html" class="btn btn-primary btn-sm">
+                        新規作成
+                    </a>
+                </div>
+            </div>
+
+            <!-- 旅程一覧 -->
+            <div id="tripsGrid" class="trips-grid"></div>
+
+            <!-- 一括選択バー -->
+            <div id="selectionBar" class="selection-bar">
+                <div class="selection-info">
+                    <span id="selectedCount">0</span> 件選択中
+                </div>
+                <div class="selection-actions">
+                    <button type="button" id="deleteSelectedBtn" class="btn btn-danger btn-sm">
+                        選択した旅程を削除
+                    </button>
+                    <button type="button" id="cancelSelectionBtn" class="btn btn-secondary btn-sm">
+                        キャンセル
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/navbar.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/list.js"></script>
+</body>
+
+</html>
